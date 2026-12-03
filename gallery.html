@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coding Club - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="setFooterDate();">
+
+    <h1>Coding Club Gallery</h1>
+
+    <div class="box">
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="register.html">Registration</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="box">
+        <h2>Our Gallery</h2>
+
+        <p>Here are some pictures related to coding and technology. Click a picture to see its description.</p>
+
+        <button id="sizeBtn" onclick="toggleImageSize()">Make Images Taller</button>
+        <button onclick="countImages()">Count Pictures</button>
+
+        <div class="gallery-grid">
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
+                    alt="Students working on computers">
+                <p>Learning and Collaboration</p>
+            </div>
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500"
+                    alt="Team working together">
+                <p>Teamwork and Projects</p>
+            </div>
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+                    alt="Computer and programming workspace">
+                <p>Programming Practice</p>
+            </div>
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500"
+                    alt="Programming code on a computer">
+                <p>Learning to Code</p>
+            </div>
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500"
+                    alt="People working as a team">
+                <p>Group Activities</p>
+            </div>
+
+            <div class="photo">
+                <img onclick="showImageInfo(this)"
+                    src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500"
+                    alt="Technology and digital learning">
+                <p>Technology and Innovation</p>
+            </div>
+
+        </div>
+    </div>
+
+    <p>Copyright 2026 Coding Club</p>
+    <p id="dateInfo"></p>
+
+</body>
+</html>

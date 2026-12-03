@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coding Club - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="setFooterDate();">
+
+    <h1>Contact Us</h1>
+
+    <div class="box">
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="register.html">Registration</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="box">
+        <h2>Contact Information</h2>
+
+        <p><b>Club Name:</b> Coding Club</p>
+
+        <p><b>Location:</b> College Computer Laboratory</p>
+
+        <p><b>Email:</b> codingclub@example.com</p>
+
+        <p>
+            You can visit the college computer laboratory
+            to learn more about our club activities.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm" onsubmit="return validateContact()" onreset="return confirmReset()">
+
+            <label>Your Name:</label><br>
+            <input type="text" name="name" id="cName">
+            <br>
+
+            <label>Your Email:</label><br>
+            <input type="text" name="email" id="cEmail">
+            <br>
+
+            <label>Subject:</label><br>
+            <input type="text" name="subject" id="cSubject">
+            <br>
+
+            <label>Your Message:</label><br>
+            <textarea name="message" id="cMessage" rows="5" cols="40"></textarea>
+            <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+    <p>Copyright 2026 Coding Club</p>
+    <p id="dateInfo"></p>
+
+</body>
+</html>

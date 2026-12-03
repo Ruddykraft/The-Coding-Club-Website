@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coding Club - Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="setFooterDate();">
+
+    <h1>Coding Club Registration</h1>
+
+    <div class="box">
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="register.html">Registration</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="box">
+        <h2>Join Our Club</h2>
+
+        <p>Fill in the form below to register your interest.</p>
+
+        <form id="regForm" onsubmit="return validateRegistration()" onreset="return confirmReset()">
+
+            <label>Full Name:</label><br>
+            <input type="text" name="fullname" id="fullname">
+            <br>
+
+            <label>Email Address:</label><br>
+            <input type="text" name="email" id="email">
+            <br>
+
+            <label>Course:</label><br>
+            <select name="course">
+                <option value="BCA">BCA</option>
+                <option value="BTech">B.Tech</option>
+                <option value="BSc">B.Sc.</option>
+                <option value="Other">Other</option>
+            </select>
+            <br>
+
+            <label>Year of Study:</label><br>
+            <input type="radio" name="year" value="First Year">
+            First Year
+
+            <input type="radio" name="year" value="Second Year">
+            Second Year
+
+            <input type="radio" name="year" value="Third Year">
+            Third Year
+            <br><br>
+
+            <label>Areas of Interest:</label><br>
+
+            <input type="checkbox" name="interest" value="Web Development">
+            Web Development
+            <br>
+
+            <input type="checkbox" name="interest" value="Programming">
+            Programming
+            <br>
+
+            <input type="checkbox" name="interest" value="Web Design">
+            Web Design
+            <br><br>
+
+            <label>Why do you want to join?</label><br>
+            <textarea name="message" id="message" rows="5" cols="40" onkeyup="updateCharCount()"></textarea>
+            <br>
+            <span id="charCount">0 characters (minimum 10)</span>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+    <p>Copyright 2026 Coding Club</p>
+    <p id="dateInfo"></p>
+
+</body>
+</html>

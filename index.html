@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coding Club - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body onload="showGreeting(); setFooterDate();">
+
+    <h1>Welcome to the Coding Club</h1>
+
+    <div class="box">
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="register.html">Registration</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div id="greeting"></div>
+
+    <div class="box">
+        <h2>About Our Club</h2>
+
+        <p>
+            The Coding Club is a place where students can learn
+            programming, develop problem-solving skills, and work
+            together on coding activities.
+        </p>
+
+        <p>
+            Our club encourages students to explore technology
+            and improve their computer skills.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Objectives</h2>
+
+        <button id="toggleBtn" onclick="toggleObjectives()">Hide Objectives</button>
+
+        <ul id="objectivesList">
+            <li>Learn the basics of programming.</li>
+            <li>Develop logical thinking skills.</li>
+            <li>Participate in coding activities.</li>
+            <li>Work together on simple projects.</li>
+            <li>Improve problem-solving abilities.</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Why Join the Coding Club?</h2>
+
+        <p>
+            Students can share ideas, learn new skills, participate
+            in activities, and explore the world of coding.
+        </p>
+
+        <p>
+            Visit our <a href="activities.html">Activities Page</a>
+            to learn more.
+        </p>
+
+        <button onclick="showTip()">Get a Coding Tip</button>
+        <button onclick="showDataTypes()">Show JavaScript Data Types</button>
+    </div>
+
+    <p>Copyright 2026 Coding Club</p>
+    <p id="dateInfo"></p>
+
+</body>
+</html>

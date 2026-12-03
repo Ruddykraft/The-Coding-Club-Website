@@ -1,0 +1,161 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    color: #333333;
+    margin: 20px;
+}
+
+h1 {
+    color: #174a8b;
+    text-align: center;
+}
+
+h2 {
+    color: #2463a6;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a {
+    color: #174a8b;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #777777;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #dce8f7;
+}
+
+img {
+    width: 250px;
+    height: 170px;
+    margin: 10px;
+    border: 1px solid #cccccc;
+}
+
+input, select, textarea {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 8px 15px;
+}
+
+/* ---- Added for JavaScript features ---- */
+#greeting {
+    background-color: #dce8f7;
+    border: 1px solid #2463a6;
+    padding: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #174a8b;
+}
+
+#todayMessage, #charCount {
+    font-style: italic;
+    color: #2463a6;
+}
+
+button {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+img {
+    cursor: pointer;
+}
+
+
+/* ---- Gallery grid: images fill the full width, no side gaps ---- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.gallery-grid .photo p {
+    margin: 6px 0 0 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    margin: 0;
+    display: block;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ---- Styled buttons ---- */
+button {
+    background-color: #174a8b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 18px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #2463a6;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* Reset buttons get a grey look so they stand apart from Submit */
+button[type="reset"] {
+    background-color: #777777;
+}
+
+button[type="reset"]:hover {
+    background-color: #555555;
+}
