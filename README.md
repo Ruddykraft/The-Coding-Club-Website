@@ -79,7 +79,7 @@ The project consists of five interconnected webpages:
 
 ## 🌍 Live Website
 
-**Website URL:** [Add Your Deployed Website Link Here]
+**Website URL:** https://ruddy.freepage.cc/
 
 ## 🎯 Learning Outcomes
 
@@ -105,12 +105,6 @@ This project provided practical experience in:
 - Automated email notifications.
 - Online workshop and event registration.
 - Enhanced accessibility and security.
-
-## 👨‍💻 Author
-
-**[Your Name]**
-
-Developed as a practical web development project to apply the fundamentals of HTML, CSS, JavaScript, and Web Hosting.
 
 ---
 
